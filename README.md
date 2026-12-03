@@ -2,6 +2,14 @@
 
 API-free, local proof of concept. No sample complaints, generated incident data, credentials, TV testing, external LLM or proxy bypass. Python, SQLite, requests, BeautifulSoup, local Sentence Transformers. This is generated implementation code, not a claim of human authorship. Evidence is extracted from source responses or explicitly marked imported/unverified.
 
+## Live UI showcase
+
+[Open the GitHub Pages demo](https://shantanuk86.github.io/market-monitor/) · [Browse the source registry](https://shantanuk86.github.io/market-monitor/#sources)
+
+![Overview of the deployed market monitor UI](docs/dashboard.png)
+
+The hosted page is a static, navigable showcase of the actual 62-entry source registry across 30 market labels. Filter sources by region or type and inspect the Reports and Clusters views. It does not collect live reports or claim confirmed incidents. Run the Python monitor and local dashboard below for actual collection and evidence review.
+
 ## Setup
 Python 3.10+; install dependencies from an approved internal mirror or offline wheels (`pip install -r requirements.txt`). Obtain the complete `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` model from an approved artifact repository and copy it into `models/multilingual`. The model is not bundled. The monitor does not download it. Model reference: https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
 
