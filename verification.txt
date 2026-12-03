@@ -1,0 +1,7 @@
+PASS: Python syntax compilation.
+PASS: empty database health command returns [].
+PASS: empty database report returns zero candidates, no fabricated incidents.
+PASS: 22 registry entries, unique identifiers, HTTPS, >=900 second intervals, disabled and unapproved defaults.
+BLOCKED: direct network DNS resolution (www.avforums.com); live crawling/robots/selectors/RSS not tested.
+NOT RUN: multilingual inference; local Sentence Transformers package/model unavailable.
+NOT RUN: Samsung corporate proxy connectivity; requires deployment environment.

@@ -1,0 +1,28 @@
+# Samsung Market Monitor v2
+
+API-free, local proof of concept. No sample complaints, generated incident data, credentials, TV testing, external LLM or proxy bypass. Python, SQLite, requests, BeautifulSoup, local Sentence Transformers. This is generated implementation code, not a claim of human authorship. Evidence is extracted from source responses or explicitly marked imported/unverified.
+
+## Setup
+Python 3.10+; install dependencies from an approved internal mirror or offline wheels (`pip install -r requirements.txt`). Obtain the complete `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` model from an approved artifact repository and copy it into `models/multilingual`. The model is not bundled. The monitor does not download it. Model reference: https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+
+Review site terms and company policy; set `enabled` and `approved` true only for sources with appropriate authorization. All sources ship disabled. Existing Google RSS feeds can replace the constructed queries, or import evidence from your existing pipelines. The built-in HTTP client uses existing environment proxy and TLS configuration; use REQUESTS_CA_BUNDLE for approved corporate CA if required. Never disable TLS verification.
+
+```
+python monitor.py once
+python monitor.py health
+python monitor.py run
+# In another terminal:
+python monitor.py report --model models/multilingual
+python monitor.py import --file /path/to/your/real-export.json
+```
+
+Import schema: array of objects with `source`, `market`, `url`, `title`, optional `body`, `publisher`, `published` (ISO 8601 with timezone or RFC 2822). No example evidence is included. Imported evidence is explicitly unverified and does not independently trigger alerts. Existing status crawlers can export this schema. Use a distinct new database from v1.
+
+## Source policy and actual limits
+11 real community listings located via web search, 11 proposed Google RSS queries. Each source has a verification note. Public search visibility is not a direct HTTP test or permission to crawl. RSS query URLs are constructed and untested. Reddit omitted from automated scraping: https://redditinc.com/policies/user-agreement . No undisclosed API, scraping proxy, CAPTCHA circumvention or credential trick. The site-specific published maximum rates are not established; 900 seconds is a conservative design floor, not a guarantee. A single scheduler process should run per shared corporate egress budget. The Samsung pages share one budget; Google feeds share another; with 10 pages a full Samsung cycle takes at least 150 minutes, not 15 minutes per page. Robots refresh costs an additional slot per origin every day. To achieve 15-minute per-region coverage with one shared host, use approved aggregate feeds or negotiate access. No automatic redirects; registry must be reviewed if URL changes. HTTP 403/407/challenge suspends group; HTTP 429 pauses entire group for at least one hour. To reset a block after authorization, stop process and review health; remove corresponding host row and affected health rows from SQLite. Robots checked from persisted cache every 24h; cached policy is applied before each content request. No retries outside budget. 304 uses previously validated content. Parser flags empty extraction rather than inventing content. Forum parsing is title/link only; no detail pages or comment scraping. For forum records, published date is unknown, not guessed. A source market is not user location.
+
+## Clustering
+Multilingual embeddings computed locally from original titles and snippets. Keyword-based issue prefilter (English, Korean, German, French, Spanish, Italian, Portuguese) limits scope; may miss paraphrases. Complete-link cosine threshold 0.76 is a tunable uncalibrated starting point. Identical text deduplicated within clusters, URL deduplicated in database. Review candidates require three distinct dated crawled reports and at least two publisher labels; labels are not proof of independent reporters. Forum-only clusters without publication timestamps appear as watch signals. Report is limited to 2,000 newest candidates first observed in the last day. No claim of confirmed outage. No LLM-generated summary. Cluster label is actual evidence title. No automatic regional tests. Reports are on-demand, scheduler collects continuously. No dashboard included.
+
+## Verification boundaries
+Public listings were found via web search on 2026-12-04. Direct container DNS resolution failed; actual raw markup, RSS, robots, terms and corporate proxy accessibility have not been validated. No live data is bundled. The local embedding dependency/model was unavailable in the execution environment, so semantic inference has not been executed here. Offline checks cover syntax, registry consistency, and empty-database reporting only. See verification.txt. Do not present this as production-ready or 100% verified.
