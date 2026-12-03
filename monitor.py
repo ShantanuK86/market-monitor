@@ -10,8 +10,8 @@ from bs4 import BeautifulSoup
 UA='SamsungMarketMonitor/2.0'
 INTERVAL=900
 BASE=Path(__file__).resolve().parent
-SERVICE=re.compile(r'gaming\s*hub|smart\s*hub|tv\s*plus|smartthings|tizen|xbox|geforce|netflix|prime video|youtube|게이밍\s*허브|스마트\s*허브|삼성\s*tv|삼성\s*티비|samsung.{0,20}(tv|fernseher|téléviseur|televisor)',re.I)
-ISSUE=re.compile(r'outage|not working|not available|disappear|missing|unable|cannot|error|fail|won.t|crash|black screen|down\b|problem|오류|먹통|사라|안\s*됨|안\s*돼|장애|접속|fehler|störung|funktioniert nicht|verschwunden|panne|ne fonctionne|disparu|problème|no funciona|error|desapare|problema|non funziona|não funciona|falha',re.I)
+SERVICE=re.compile(r'gaming\s*hub|smart\s*hub|tv\s*plus|smartthings|tizen|xbox|geforce|netflix|prime video|youtube|게이밍\s*허브|스마트\s*허브|삼성\s*tv|삼성\s*티비|samsung.{0,20}(tv|fernseher|téléviseur|televisor|televisie|televizyon)|telewizor.{0,15}samsung|televisão.{0,15}samsung|ทีวี.{0,15}samsung|سامسونج.{0,15}تلفزيون',re.I)
+ISSUE=re.compile(r'outage|not working|not available|disappear|missing|unable|cannot|error|fail|won.t|crash|black screen|down\b|problem|오류|먹통|사라|안\s*됨|안\s*돼|장애|접속|fehler|störung|funktioniert nicht|verschwunden|panne|ne fonctionne|disparu|problème|no funciona|desapare|problema|non funziona|não funciona|falha|werkt niet|storing|verdwenen|fout|nie działa|nie dziala|błąd|awaria|çalışmıyor|hata|arıza|tidak bisa|tidak berfungsi|gangguan|không hoạt động|không xem được|lỗi|エラー|見られない|接続できない|不具合|لا يعمل|مشكلة|خطأ|ไม่ทำงาน|มีปัญหา|fungerar inte|ur funktion',re.I)
 
 def db(path):
  c=sqlite3.connect(path); c.row_factory=sqlite3.Row

@@ -12,7 +12,7 @@
     "enabled": false,
     "approved": false,
     "verification": "Public listing found in web search; direct HTTP and selectors not validated",
-    "reference": "turn420091view1"
+    "reference_url": "https://community.samsung.com/us/categories/home-entertainment"
   },
   {
     "id": "samsung-uk",
@@ -27,7 +27,7 @@
     "enabled": false,
     "approved": false,
     "verification": "Public listing found in web search; direct HTTP and selectors not validated",
-    "reference": "turn420091view2"
+    "reference_url": "https://community.samsung.com/uk/topics/tv/eu_uk-tv"
   },
   {
     "id": "samsung-de",
@@ -42,7 +42,7 @@
     "enabled": false,
     "approved": false,
     "verification": "Public listing found in web search; direct HTTP and selectors not validated",
-    "reference": "turn420091view3"
+    "reference_url": "https://community.samsung.com/de/topics/tv/eu_de-tv"
   },
   {
     "id": "samsung-fr",
@@ -57,7 +57,7 @@
     "enabled": false,
     "approved": false,
     "verification": "Public listing found in web search; direct HTTP and selectors not validated",
-    "reference": "turn420091view4"
+    "reference_url": "https://community.samsung.com/fr/topics/t%C3%A9l%C3%A9viseurs/eu_fr-tv"
   },
   {
     "id": "samsung-kr",
@@ -72,7 +72,7 @@
     "enabled": false,
     "approved": false,
     "verification": "Public listing found in web search; direct HTTP and selectors not validated",
-    "reference": "turn420091view5"
+    "reference_url": "https://community.samsung.com/kr/topics/%EC%82%BC%EC%84%B1-tv-%ED%94%8C%EB%9F%AC%EC%8A%A4/r1_kr-community-svc-TVPLUS"
   },
   {
     "id": "samsung-ca",
@@ -87,7 +87,7 @@
     "enabled": false,
     "approved": false,
     "verification": "Public listing found in web search; direct HTTP and selectors not validated",
-    "reference": "turn207356search29"
+    "reference_url": "https://community.samsung.com/ca/topics/home-entertainment-46604b"
   },
   {
     "id": "samsung-au",
@@ -102,7 +102,7 @@
     "enabled": false,
     "approved": false,
     "verification": "Public listing found in web search; direct HTTP and selectors not validated",
-    "reference": "turn420091search1"
+    "reference_url": "https://community.samsung.com/au/topics/tv-audio"
   },
   {
     "id": "samsung-es",
@@ -117,7 +117,7 @@
     "enabled": false,
     "approved": false,
     "verification": "Public listing found in web search; direct HTTP and selectors not validated",
-    "reference": "turn420091search2"
+    "reference_url": "https://community.samsung.com/es/topics/tvs/eu_es-tv"
   },
   {
     "id": "samsung-it",
@@ -132,7 +132,7 @@
     "enabled": false,
     "approved": false,
     "verification": "Public listing found in web search; direct HTTP and selectors not validated",
-    "reference": "turn420091search4"
+    "reference_url": "https://community.samsung.com/it/topics/smart-tv/eu_it-tv"
   },
   {
     "id": "samsung-br",
@@ -147,7 +147,7 @@
     "enabled": false,
     "approved": false,
     "verification": "Public listing found in web search; direct HTTP and selectors not validated",
-    "reference": "turn420091search15"
+    "reference_url": "https://community.samsung.com/br/categories/tv/r1_br-TV"
   },
   {
     "id": "avforums",
@@ -161,7 +161,7 @@
     "enabled": false,
     "approved": false,
     "verification": "Public listing opened through web search; direct HTTP and selectors not validated",
-    "reference": "turn420091view0"
+    "reference_url": "https://www.avforums.com/forums/samsung-tvs.145/"
   },
   {
     "id": "news-us",
@@ -272,5 +272,507 @@
     "enabled": false,
     "approved": false,
     "verification": "Constructed Google News RSS query; endpoint response not verified; replace with existing approved feed if applicable"
+  },
+  {
+    "id": "samsung-us-led",
+    "market": "US",
+    "kind": "html",
+    "url": "https://community.samsung.com/us/topics/led-and-oled-tvs",
+    "selector": "a[href*=\"/conversations/\"]",
+    "link_pattern": "/conversations/",
+    "tv_specific": true,
+    "budget_group": "samsung-community",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://community.samsung.com/us/topics/led-and-oled-tvs"
+  },
+  {
+    "id": "samsung-us-qled",
+    "market": "US",
+    "kind": "html",
+    "url": "https://community.samsung.com/us/topics/qled-and-the-frame-tvs",
+    "selector": "a[href*=\"/conversations/\"]",
+    "link_pattern": "/conversations/",
+    "tv_specific": true,
+    "budget_group": "samsung-community",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://community.samsung.com/us/topics/qled-and-the-frame-tvs"
+  },
+  {
+    "id": "samsung-us-gaming",
+    "market": "US",
+    "kind": "html",
+    "url": "https://community.samsung.com/us/topics/gaming-7606b5",
+    "selector": "a[href*=\"/conversations/\"]",
+    "link_pattern": "/conversations/",
+    "tv_specific": false,
+    "budget_group": "samsung-community",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://community.samsung.com/us/topics/gaming-7606b5"
+  },
+  {
+    "id": "samsung-nl",
+    "market": "NL",
+    "kind": "html",
+    "url": "https://community.samsung.com/nl/topics/televisie/eu_nl-tv",
+    "selector": "a[href*=\"/conversations/\"]",
+    "link_pattern": "/conversations/",
+    "tv_specific": true,
+    "budget_group": "samsung-community",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://community.samsung.com/nl/topics/televisie/eu_nl-tv"
+  },
+  {
+    "id": "samsung-pl",
+    "market": "PL",
+    "kind": "html",
+    "url": "https://community.samsung.com/pl/topics/telewizory/eu_pl-tv",
+    "selector": "a[href*=\"/conversations/\"]",
+    "link_pattern": "/conversations/",
+    "tv_specific": true,
+    "budget_group": "samsung-community",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://community.samsung.com/pl/topics/telewizory/eu_pl-tv"
+  },
+  {
+    "id": "samsung-pt",
+    "market": "PT",
+    "kind": "html",
+    "url": "https://community.samsung.com/pt/topics/televis%C3%A3o/eu_pt-tv",
+    "selector": "a[href*=\"/conversations/\"]",
+    "link_pattern": "/conversations/",
+    "tv_specific": true,
+    "budget_group": "samsung-community",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://community.samsung.com/pt/topics/televis%C3%A3o/eu_pt-tv"
+  },
+  {
+    "id": "samsung-tr",
+    "market": "TR",
+    "kind": "html",
+    "url": "https://community.samsung.com/tr/topics/tv",
+    "selector": "a[href*=\"/conversations/\"]",
+    "link_pattern": "/conversations/",
+    "tv_specific": true,
+    "budget_group": "samsung-community",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://community.samsung.com/tr/topics/tv"
+  },
+  {
+    "id": "samsung-za",
+    "market": "ZA",
+    "kind": "html",
+    "url": "https://community.samsung.com/za/topics/consumer-electronics",
+    "selector": "a[href*=\"/conversations/\"]",
+    "link_pattern": "/conversations/",
+    "tv_specific": false,
+    "budget_group": "samsung-community",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://community.samsung.com/za/topics/consumer-electronics"
+  },
+  {
+    "id": "samsung-lk",
+    "market": "LK",
+    "kind": "html",
+    "url": "https://community.samsung.com/lk/categories/consumer-electronics",
+    "selector": "a[href*=\"/conversations/\"]",
+    "link_pattern": "/conversations/",
+    "tv_specific": false,
+    "budget_group": "samsung-community",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://community.samsung.com/lk/categories/consumer-electronics"
+  },
+  {
+    "id": "samsung-id",
+    "market": "ID",
+    "kind": "html",
+    "url": "https://community.samsung.com/id/topics/home-living",
+    "selector": "a[href*=\"/conversations/\"]",
+    "link_pattern": "/conversations/",
+    "tv_specific": false,
+    "budget_group": "samsung-community",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://community.samsung.com/id/topics/home-living"
+  },
+  {
+    "id": "samsung-in",
+    "market": "IN",
+    "kind": "html",
+    "url": "https://community.samsung.com/in/topics/others-d77c03",
+    "selector": "a[href*=\"/conversations/\"]",
+    "link_pattern": "/conversations/",
+    "tv_specific": false,
+    "budget_group": "samsung-community",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://community.samsung.com/in/topics/others-d77c03"
+  },
+  {
+    "id": "samsung-mx",
+    "market": "MX",
+    "kind": "html",
+    "url": "https://community.samsung.com/mx/topics/otros/r1_mx-community-other",
+    "selector": "a[href*=\"/conversations/\"]",
+    "link_pattern": "/conversations/",
+    "tv_specific": false,
+    "budget_group": "samsung-community",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://community.samsung.com/mx/topics/otros/r1_mx-community-other"
+  },
+  {
+    "id": "samsung-ph",
+    "market": "PH",
+    "kind": "html",
+    "url": "https://community.samsung.com/ph/topics/support/r1_ask-sam",
+    "selector": "a[href*=\"/conversations/\"]",
+    "link_pattern": "/conversations/",
+    "tv_specific": false,
+    "budget_group": "samsung-community",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://community.samsung.com/ph/topics/support/r1_ask-sam"
+  },
+  {
+    "id": "samsung-sg",
+    "market": "SG",
+    "kind": "html",
+    "url": "https://community.samsung.com/sg/topics/support/r1_sg-community-Support",
+    "selector": "a[href*=\"/conversations/\"]",
+    "link_pattern": "/conversations/",
+    "tv_specific": false,
+    "budget_group": "samsung-community",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://community.samsung.com/sg/topics/support/r1_sg-community-Support"
+  },
+  {
+    "id": "hifivision",
+    "market": "IN",
+    "kind": "html",
+    "url": "https://www.hifivision.com/forums/television.13/",
+    "selector": "a[href*=\"/threads/\"]",
+    "link_pattern": "/threads/[^/]+/?$",
+    "tv_specific": false,
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Forum category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://www.hifivision.com/forums/television.13/"
+  },
+  {
+    "id": "avpasion",
+    "market": "ES",
+    "kind": "html",
+    "url": "https://foro.avpasion.com/f/samsung-tv/",
+    "selector": "a[href*=\"/t/\"]",
+    "link_pattern": "/t/[^/]+/?$",
+    "tv_specific": true,
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Forum category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://foro.avpasion.com/f/samsung-tv/"
+  },
+  {
+    "id": "hifi-forum-oled",
+    "market": "DE",
+    "kind": "html",
+    "url": "https://www.hifi-forum.de/viewforum-313.html",
+    "selector": "a[href*=\"viewthread-\"]",
+    "link_pattern": "/viewthread-\\d+-\\d+\\.html$",
+    "tv_specific": true,
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Forum category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://www.hifi-forum.de/viewforum-313.html"
+  },
+  {
+    "id": "hifi-forum-lcd",
+    "market": "DE",
+    "kind": "html",
+    "url": "https://www.hifi-forum.de/viewforum-151.html",
+    "selector": "a[href*=\"viewthread-\"]",
+    "link_pattern": "/viewthread-\\d+-\\d+\\.html$",
+    "tv_specific": true,
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Forum category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://www.hifi-forum.de/viewforum-151.html"
+  },
+  {
+    "id": "whirlpool-tvs",
+    "market": "AU",
+    "kind": "html",
+    "url": "https://forums.whirlpool.net.au/forum/126?g=186",
+    "selector": "a[href*=\"/thread/\"]",
+    "link_pattern": "/thread/[a-zA-Z0-9]+/?$",
+    "tv_specific": false,
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Forum category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://forums.whirlpool.net.au/forum/126?g=186"
+  },
+  {
+    "id": "hardwarezone-displays",
+    "market": "SG",
+    "kind": "html",
+    "url": "https://forums.hardwarezone.com.sg/forums/the-house-of-displays.226/",
+    "selector": "a[href*=\"/threads/\"]",
+    "link_pattern": "/threads/[^/]+/?$",
+    "tv_specific": false,
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Forum category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://forums.hardwarezone.com.sg/forums/the-house-of-displays.226/"
+  },
+  {
+    "id": "donanimhaber-tvs",
+    "market": "TR",
+    "kind": "html",
+    "url": "https://forum.donanimhaber.com/tv-genel--f761",
+    "selector": "a[href*=\"--\"]",
+    "link_pattern": "/[^/]+--\\d+/?$",
+    "tv_specific": false,
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Forum category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://forum.donanimhaber.com/tv-genel--f761"
+  },
+  {
+    "id": "digitalspy-tv",
+    "market": "UK",
+    "kind": "html",
+    "url": "https://forums.digitalspy.com/categories/tv-and-home-entertainment-technology",
+    "selector": "a[href*=\"/discussion/\"]",
+    "link_pattern": "/discussion/\\d+/?$",
+    "tv_specific": false,
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Forum category located in public search on 2026-12-04; raw HTML, selector, robots and access untested",
+    "reference_url": "https://forums.digitalspy.com/categories/tv-and-home-entertainment-technology"
+  },
+  {
+    "id": "news-mx",
+    "market": "MX",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28Samsung+TV+OR+Gaming+Hub%29+when%3A1d&hl=es-419&gl=MX&ceid=MX%3Aes-419",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
+  },
+  {
+    "id": "news-nl",
+    "market": "NL",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28Samsung+televisie+OR+Gaming+Hub%29+when%3A1d&hl=nl&gl=NL&ceid=NL%3Anl",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
+  },
+  {
+    "id": "news-pl",
+    "market": "PL",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28telewizor+Samsung+OR+Gaming+Hub%29+when%3A1d&hl=pl&gl=PL&ceid=PL%3Apl",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
+  },
+  {
+    "id": "news-pt",
+    "market": "PT",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28televis%C3%A3o+Samsung+OR+Gaming+Hub%29+when%3A1d&hl=pt-PT&gl=PT&ceid=PT%3Apt",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
+  },
+  {
+    "id": "news-tr",
+    "market": "TR",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28Samsung+televizyon+OR+Gaming+Hub%29+when%3A1d&hl=tr&gl=TR&ceid=TR%3Atr",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
+  },
+  {
+    "id": "news-za",
+    "market": "ZA",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28Samsung+TV+OR+Gaming+Hub%29+when%3A1d&hl=en-ZA&gl=ZA&ceid=ZA%3Aen",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
+  },
+  {
+    "id": "news-id",
+    "market": "ID",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28TV+Samsung+OR+Gaming+Hub%29+when%3A1d&hl=id&gl=ID&ceid=ID%3Aid",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
+  },
+  {
+    "id": "news-ph",
+    "market": "PH",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28Samsung+TV+OR+Gaming+Hub%29+when%3A1d&hl=en-PH&gl=PH&ceid=PH%3Aen",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
+  },
+  {
+    "id": "news-sg",
+    "market": "SG",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28Samsung+TV+OR+Gaming+Hub%29+when%3A1d&hl=en-SG&gl=SG&ceid=SG%3Aen",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
+  },
+  {
+    "id": "news-my",
+    "market": "MY",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28Samsung+TV+OR+Gaming+Hub%29+when%3A1d&hl=en-MY&gl=MY&ceid=MY%3Aen",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
+  },
+  {
+    "id": "news-th",
+    "market": "TH",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28%E0%B8%97%E0%B8%B5%E0%B8%A7%E0%B8%B5+Samsung+OR+Gaming+Hub%29+when%3A1d&hl=th&gl=TH&ceid=TH%3Ath",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
+  },
+  {
+    "id": "news-vn",
+    "market": "VN",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28TV+Samsung+OR+Gaming+Hub%29+when%3A1d&hl=vi&gl=VN&ceid=VN%3Avi",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
+  },
+  {
+    "id": "news-jp",
+    "market": "JP",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28Samsung+%E3%83%86%E3%83%AC%E3%83%93+OR+Gaming+Hub%29+when%3A1d&hl=ja&gl=JP&ceid=JP%3Aja",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
+  },
+  {
+    "id": "news-ae",
+    "market": "AE",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28Samsung+TV+OR+Gaming+Hub%29+when%3A1d&hl=en-AE&gl=AE&ceid=AE%3Aen",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
+  },
+  {
+    "id": "news-sa",
+    "market": "SA",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86+%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC+OR+Gaming+Hub%29+when%3A1d&hl=ar&gl=SA&ceid=SA%3Aar",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
+  },
+  {
+    "id": "news-ar",
+    "market": "AR",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28Samsung+TV+OR+Gaming+Hub%29+when%3A1d&hl=es-419&gl=AR&ceid=AR%3Aes-419",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
+  },
+  {
+    "id": "news-co",
+    "market": "CO",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28Samsung+TV+OR+Gaming+Hub%29+when%3A1d&hl=es-419&gl=CO&ceid=CO%3Aes-419",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
+  },
+  {
+    "id": "news-se",
+    "market": "SE",
+    "kind": "rss",
+    "url": "https://news.google.com/rss/search?q=%28Samsung+TV+OR+Gaming+Hub%29+when%3A1d&hl=sv&gl=SE&ceid=SE%3Asv",
+    "interval_seconds": 900,
+    "enabled": false,
+    "approved": false,
+    "verification": "Constructed locale query on 2026-12-04; RSS response, locale parameters and market relevance untested; replace with approved feed if needed"
   }
 ]

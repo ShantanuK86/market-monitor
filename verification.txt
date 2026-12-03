@@ -1,7 +1,9 @@
 PASS: Python syntax compilation.
 PASS: empty database health command returns [].
 PASS: empty database report returns zero candidates, no fabricated incidents.
-PASS: 22 registry entries, unique identifiers, HTTPS, >=900 second intervals, disabled and unapproved defaults.
-BLOCKED: direct network DNS resolution (www.avforums.com); live crawling/robots/selectors/RSS not tested.
+PASS: 62 registry entries, unique identifiers, HTTPS, >=900 second intervals, disabled and unapproved defaults.
+NOT RUN: live crawling/robots/selectors/RSS for added regional sources; public search discovery is not direct HTTP validation.
 NOT RUN: multilingual inference; local Sentence Transformers package/model unavailable.
 NOT RUN: Samsung corporate proxy connectivity; requires deployment environment.
+PASS: all 40 new entries retain disabled and unapproved defaults; 30 market labels total.
+PASS: local dashboard routes render, source table lists all 62 entries, and test-record HTML is escaped.
