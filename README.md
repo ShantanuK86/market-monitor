@@ -1,5 +1,7 @@
 # Samsung Market Monitor v2
 
+**Live demo:** https://shantanuk86.github.io/market-monitor/ (static GitHub Pages showcase)
+
 API-free, local proof of concept. No sample complaints, generated incident data, credentials, TV testing, external LLM or proxy bypass. Python, SQLite, requests, BeautifulSoup, local Sentence Transformers. This is generated implementation code, not a claim of human authorship. Evidence is extracted from source responses or explicitly marked imported/unverified.
 
 ## Live UI showcase
